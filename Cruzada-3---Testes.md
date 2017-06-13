@@ -99,24 +99,39 @@ O administrador deverá estar logado no sistema.
 
 ###### 6. Fluxo de Exceção
 
+## 4. Requisitos Não-funcionais
 
-## 4. Estratégia de Testes
+## 5. Mensagens
 
-#### 4.1 Níveis de Testes
+## 6. Estratégia de Testes
 
-#### 4.2 Tipos de Testes
+#### 6.1 Níveis de Testes
 
-#### 4.3 Técnicas usadas
+#### 6.2 Tipos de Testes
 
-#### 4.4 Ferramentas
+#### 6.3 Técnicas usadas
 
-#### 4.5 Ambiente de Testes
+#### 6.4 Ferramentas
 
-#### 4.6 Produtos gerados
+#### 6.5 Ambiente de Testes
 
-## 5. Roteiro de testes
+#### 6.6 Produtos gerados
 
-x|x|x|x
------|------|---------|-------
-x|x|x|x|
-x|x|x|x|
+## 7. Roteiro de testes
+
+ID|x|
+-----|------|
+Descrição|x|
+Objetivo|x|
+Requisito|x|
+Foco de Qualidade|x|
+Nível|x|
+Técnica|x|
+Ambiente|x|
+Papéis Responsáveis|x|
+Pré-Condições|x|
+Procedimento|x|
+Resultado Esperado|x|
+Status|x|
+Descrição do Defeito ou Falha|x|
+Ponto no Ciclo de Vida que deve ser executado|x|
