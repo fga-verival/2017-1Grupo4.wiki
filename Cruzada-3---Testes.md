@@ -8,6 +8,13 @@
 
 ## 3. Especificação de Caso de Uso
 
+#### 3.1 (nome da funcionalidade)
+
+x|x|x|x
+-----|------|---------|-------
+x|x|x|x|
+x|x|x|x|
+
 ## 4. Estratégia de Testes
 
 #### 4.1 Níveis de Testes
