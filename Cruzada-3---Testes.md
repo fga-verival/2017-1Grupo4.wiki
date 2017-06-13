@@ -1,5 +1,5 @@
 ## 1. Objetivo
-O objetivo desse trabalho é testar a funcionalidade de 'Manter lista de questões' do trabalho que está sendo desenvolvido na matéria de Técnicas de Programação.
+O objetivo desse trabalho é testar a funcionalidade de 'Manter lista de questões' do trabalho que está sendo desenvolvido na matéria de Técnicas de Programação. O aplicativo de chama TeamBasedLearningApp.
 
 Esse teste deverá descrever:
 * O requisito da funcionalidade a ser testada
@@ -11,6 +11,8 @@ dos testes a serem executados.
 * O roteiro dos testes a serem feitos contendo a lista dos casos de testes identificados
 
 ## 2. Descrição do Software escolhido
+
+A aprendizagem baseada em equipe é uma estratégia de ensino de aprendizagem colaborativa que se concentra em um ciclo de três passos: preparação; Garantia de preparação na classe e exercício centrado na aplicação.
 
 #### 2.1 Conteúdo do Software
 
