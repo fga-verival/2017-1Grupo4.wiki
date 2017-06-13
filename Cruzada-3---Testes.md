@@ -14,9 +14,15 @@ dos testes a serem executados.
 
 A aprendizagem baseada em equipe é uma estratégia de ensino de aprendizagem colaborativa que se concentra em um ciclo de três passos: preparação; Garantia de preparação na classe e exercício centrado na aplicação.
 
+No primeiro passo, os alunos devem completar os materiais preparatórios antes de uma aula, que podem ser artigos, textos, imagens e muitos outros. No segundo passo, os alunos devem fazer duas provas, teste de garantia de prontidão individual (IRAT) e teste de segurança Readines. Finalmente, o último passo é tudo sobre os alunos usando os conhecimentos adquiridos para resolver um problema ou desafio e chegar a um consenso para escolher a melhor solução das opções disponíveis.
+
+O cliente deste projeto está aplicando esta metodologia em suas aulas, "Medição e análise" e "Requisitos de Software". Para alcançar o sucesso ou ajudar a aplicação da metodologia, o cliente precisa de uma solução de software que simplifique o passo dois do TBL.
+
 #### 2.1 Conteúdo do Software
 
+
 #### 2.2 Funcionalidade escolhida
+
 
 ## 3. Especificação de Caso de Uso
 
