@@ -19,26 +19,54 @@ No primeiro passo, os alunos devem completar os materiais preparatórios antes d
 O cliente deste projeto está aplicando esta metodologia em suas aulas, "Medição e análise" e "Requisitos de Software". Para alcançar o sucesso ou ajudar a aplicação da metodologia, o cliente precisa de uma solução de software que simplifique o passo dois do TBL.
 
 #### 2.1 Conteúdo do Software
-As funcionalidades do software escolhido são:
 
-- Os alunos se cadastrarem no sistema
-- O administrador, no caso a professora, cria lista de questões
-- Os alunos respondem as questões individualmente
-- Os alunos respondem as questões em grupo
-
-Uma funcionalidade interessante do software é que a cada grupo de questões respondidas, são atribuídas notas.
+A solução de software que será desenvolvida concentra-se no segundo passo do TBL. Isso significa que está focado em simplificar IRAT e RAT e fornecer maneiras para o cliente medir o desempenho das classes e gerenciar as classes também.
 
 #### 2.2 Funcionalidade escolhida
-A funcionalidade escolhida para realizar o plano de teste será a de 'Manter lista de questões'.
+
+O cliente criará novas listas de exercícios, criará novas perguntas para cada lista, gerenciará a disponibilidade das listas e verá as estatísticas de cada lista. A maioria dos usuários, os alunos, poderá atender as listas disponíveis em dois modos diferentes: individual e colaborativo (em grupo).
 
 ## 3. Especificação de Caso de Uso
 
-#### 3.1 (nome da funcionalidade)
+#### 3.1 Criar nova lista 
+###### 1. Descrição
 
-x|x|x|x
------|------|---------|-------
-x|x|x|x|
-x|x|x|x|
+###### 2. Atores
+
+###### 3. Pré-condição
+
+###### 4. Fluxo de Evento
+
+###### 5. Fluxo Alternativo
+
+###### 6. Fluxo de Exceção
+
+#### 3.2 Editar nova lista 
+###### 1. Descrição
+
+###### 2. Atores
+
+###### 3. Pré-condição
+
+###### 4. Fluxo de Evento
+
+###### 5. Fluxo Alternativo
+
+###### 6. Fluxo de Exceção
+
+#### 3.3 Deletar nova lista 
+###### 1. Descrição
+
+###### 2. Atores
+
+###### 3. Pré-condição
+
+###### 4. Fluxo de Evento
+
+###### 5. Fluxo Alternativo
+
+###### 6. Fluxo de Exceção
+
 
 ## 4. Estratégia de Testes
 
@@ -56,3 +84,7 @@ x|x|x|x|
 
 ## 5. Roteiro de testes
 
+x|x|x|x
+-----|------|---------|-------
+x|x|x|x|
+x|x|x|x|
