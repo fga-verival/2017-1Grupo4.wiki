@@ -19,10 +19,17 @@ No primeiro passo, os alunos devem completar os materiais preparatórios antes d
 O cliente deste projeto está aplicando esta metodologia em suas aulas, "Medição e análise" e "Requisitos de Software". Para alcançar o sucesso ou ajudar a aplicação da metodologia, o cliente precisa de uma solução de software que simplifique o passo dois do TBL.
 
 #### 2.1 Conteúdo do Software
+As funcionalidades do software escolhido são:
 
+- Os alunos se cadastrarem no sistema
+- O administrador, no caso a professora, cria lista de questões
+- Os alunos respondem as questões individualmente
+- Os alunos respondem as questões em grupo
+
+Uma funcionalidade interessante do software é que a cada grupo de questões respondidas, são atribuídas notas.
 
 #### 2.2 Funcionalidade escolhida
-
+A funcionalidade escolhida para realizar o plano de teste será a de 'Manter lista de questões'.
 
 ## 3. Especificação de Caso de Uso
 
