@@ -28,40 +28,72 @@ O cliente criará novas listas de exercícios, criará novas perguntas para cada
 
 ## 3. Especificação de Caso de Uso
 
-#### 3.1 Criar nova lista 
+#### 3.1 Manter nova lista 
+###### 1. Descrição
+Este Caso de uso tem como objetivo criar, deletar, editar de uma nova lista de exercícios .
+
+###### 2. Atores
+- Administrador
+
+###### 3. Pré-condição
+O administrador deverá estar logado no sistema.
+
+###### 4. Fluxo de Eventos 
+
+- **Fluxo Principal**
+
+1 -  O administrador clica no campo de banco de listas de exercícios.
+
+2 -  O sistema irá mostrar as listas já criadas
+
+5 - O administrador será redirecionado para o banco de listas, onde serão apresentadas as seguintes opções:
+
+        5.1 - Criar uma nova lista de exercícios [FA01]
+        5.2 - Atualizar/Editar dados de uma lista de exercícios [FA02]
+        5.2 - Excluir uma lista de exercícios [FA03]
+
+- **Fluxo Alternativo**
+
+###### [FA01] - Criar uma nova lista de exercícios
+
+###### [FA02] - Atualizar/Editar dados de uma lista de exercícios
+
+###### [FA03] - Excluir uma lista de exercícios
+
+
+#### 3.2 Gerenciar disponibilidade de uma lista
 ###### 1. Descrição
 
 ###### 2. Atores
 
 ###### 3. Pré-condição
 
-###### 4. Fluxo de Evento
+###### 4. Fluxo de Eventos 
+
+- **Fluxo Principal**
+
+- **Fluxo Alternativo**
+
+- **Fluxo de Exceção**
 
 ###### 5. Fluxo Alternativo
 
 ###### 6. Fluxo de Exceção
 
-#### 3.2 Editar nova lista 
+#### 3.3 Verificar as estatísticas de uma lista de exercícios
 ###### 1. Descrição
 
 ###### 2. Atores
 
 ###### 3. Pré-condição
 
-###### 4. Fluxo de Evento
+###### 4. Fluxo de Eventos 
 
-###### 5. Fluxo Alternativo
+- **Fluxo Principal**
 
-###### 6. Fluxo de Exceção
+- **Fluxo Alternativo**
 
-#### 3.3 Deletar nova lista 
-###### 1. Descrição
-
-###### 2. Atores
-
-###### 3. Pré-condição
-
-###### 4. Fluxo de Evento
+- **Fluxo de Exceção**
 
 ###### 5. Fluxo Alternativo
 
