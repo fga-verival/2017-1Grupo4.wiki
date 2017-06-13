@@ -103,6 +103,10 @@ O administrador deverá estar logado no sistema.
 
 ## 5. Mensagens
 
+- Exclusão: assim que o administrador selecionar a opção de excluir uma lista de exercício, deverá aparecer a mensagem "Você realmente deseja apagar essa lista?"
+
+- Edição: quando o administrador editar alguma lista de exercícios, deverá aparecer a mensagem "Você deseja salvar as modificações feitas?"
+
 ## 6. Estratégia de Testes
 
 #### 6.1 Níveis de Testes
