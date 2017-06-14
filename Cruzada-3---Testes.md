@@ -42,7 +42,7 @@ O administrador criará novas listas de exercícios, adicionará novas perguntas
 
 ### 3.1 Manter nova lista 
 ###### 1. Descrição
-Este Caso de uso tem como objetivo criar, deletar, editar de uma nova lista de exercícios .
+Este Caso de uso tem como objetivo criar, deletar, editar de uma nova lista de exercícios.
 
 ###### 2. Atores
 - Administrador
@@ -54,7 +54,7 @@ O administrador deverá estar logado no sistema.
 
 - **Fluxo Principal**
 
-1 -  O administrador clica no campo de banco de listas de exercícios.
+1 -  O administrador clica no campo de listas de exercícios.
 
 2 -  O sistema irá mostrar as listas já criadas
 
@@ -64,13 +64,69 @@ O administrador deverá estar logado no sistema.
         3.2 - Atualizar/Editar dados de uma lista de exercícios [FA02]
         3.2 - Excluir uma lista de exercícios [FA03]
 
+4 - O caso de uso é finalizado.
+
+
 - **Fluxo Alternativo**
 
 ###### [FA01] - Criar uma nova lista de exercícios
+A partir do passo 3:
+FA01.1 - O sistema irá apresentar um formulário com as informações: Título da Lista, Descrição da lista, Matéria associada, Disponibilidade da lista, Questões da Lista.
+
+FA01.2 - O ator irá preencher os campos necessários para a criação da lista.
+
+FA01.3 - O ator irá concluir a criação da lista ao clicar em "Criar Lista". Pode entrar no fluxo de exceção FE01.1.
+
+FA01.4 - O sistema salva as informações preenchidas e retorna ao passo 3 do fluxo básico.
+
 
 ###### [FA02] - Atualizar/Editar dados de uma lista de exercícios
 
+A partir do passo 3:
+
+FA02.1 - O sistema irá apresentar um formulário com as informações: Título da Lista, Descrição da lista, Matéria associada, Disponibilidade da lista, Questões da Lista. Essas informações já estarão preenchidas, onde será capaz editá-las.
+
+FA02.2 - O ator irá editar as informações que deseja.
+
+FA02.3 - O ator irá confirmar as alterações ao clicar em "Salvar Lista". Fluxo de exceção E1.
+
+FA02.4 - O sistema salva as informações preenchidas e retorna ao passo 3 do fluxo básico.
+
+
 ###### [FA03] - Excluir uma lista de exercícios
+
+A partir do passo 3:
+
+FA03.1 - O ator irá escolher uma das listas apresentadas e excluí-la ao clicar no ícone de "Excluir".
+
+FA03.2 - O sistema irá apresentar a mensagem de confirmação M01. Fluxo de exceção FE02.
+
+FA03.3 - O ator confirma a mensagem.
+
+FA03.4 - O sistema irá excluir a lista do banco de dados.
+
+FA03.5 - O caso de uso retorna para o passo 3 do fluxo básico.
+
+
+- **Fluxo de Exceção**
+
+**(FE01) Campos obrigatórios:**
+
+Nos passos F01.4, F02.3:
+
+FE01.1 - O sistema verifica que existem campos obrigatórios para a criação da lista que ainda não foram preenchidos.
+
+FE01.2 - O sistema retorna uma mensagem de aviso ao ator do caso de uso.
+
+FE01.3 - O caso de uso retorna ao passo F01.2, F02.2 (Erro) ou F01.4,F02.4 (Sucesso).
+
+**(FE02) Cancelar exclusão:**
+
+No passo FA03.2:
+
+FE02.1 - O ator rejeita a mensagem de confirmação de exclusão M01.
+
+FE02.2 - O caso de uso retorna para o passo 3 do fluxo básico.
 
 
 ### 3.2 Gerenciar disponibilidade de uma lista
