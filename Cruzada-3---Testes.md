@@ -268,8 +268,33 @@ Foram escolhidos sistemas operacionais que ainda estão sendo utilizados em gran
 
 - Resultado de Teste: documento que será gerado com os resultados da execução de cada roteiro de teste.
 
+<a name="Regras"></a>
+## 7. Regras de negócio
+
+** 7.1 - Alternativa**
+Item|Descrição|Tipo|Obrigatório|
+-----|-------|------|-----------|
+Descrição|Descrição da alternativa|String|Sim|
+Pontuação|Definida por ser a correta ou não|Inteiro|Sim|
+
+** 7.2 - Questão**
+Item|Descrição|Tipo|Obrigatório|
+-----|-------|------|-----------|
+Descrição|Descrição da questão|String|Sim|
+Alternativas|Lista de alternativas da questão|Array<Alternativas>|Sim|
+
+** 7.3 - Lista**
+Item|Descrição|Tipo|Obrigatório|
+-----|-------|------|-----------|
+Descrição|Descrição da lista|String|Sim|
+Título|Título da lista|String|Sim|
+Disciplina|Disciplina específica da lista|ENUM|Sim|
+Disponível|Disponibilidade da lista para usuários alunos|Boolean|Sim|
+Questões|Lista de questões da lista|Array<Questões>|Sim|
+Criado em|Data de criação da lista|Date|Sim
+
 <a name="Roteiro"></a>
-## 7. Roteiro de testes
+## 8. Roteiro de testes
 
 ID|TC01|
 -----|------|
