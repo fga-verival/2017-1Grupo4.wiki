@@ -84,6 +84,7 @@ Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para q
 ###### 4. Fluxo de Eventos 
 
 - **Fluxo Principal**
+
 1 -  O administrador clica no campo de banco de listas de exercícios.
 
 2 -  O sistema irá mostrar as listas já criadas
@@ -117,6 +118,7 @@ Este caso de uso tem como objetivo disponibilizar os dados estatísticos das lis
 ###### 4. Fluxo de Eventos 
 
 - **Fluxo Principal**
+
 1 -  O administrador, já logado, clica no campo de banco de listas de exercícios.
 
 2 -  O sistema irá mostrar as listas já criadas e respondidas
