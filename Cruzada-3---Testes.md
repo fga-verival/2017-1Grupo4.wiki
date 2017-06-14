@@ -271,7 +271,7 @@ Foram escolhidos sistemas operacionais que ainda estão sendo utilizados em gran
 <a name="Roteiro"></a>
 ## 7. Roteiro de testes
 
-ID|CT01|
+ID|TC01|
 -----|------|
 Descrição|Testar apresentação das listas|
 Objetivo|Verificar se as listas estão sendo exibidas ao usuário|
@@ -288,7 +288,7 @@ Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|CT02|
+ID|TC02|
 -----|------|
 Descrição|Testar disponibilidade das listas|
 Objetivo|Testar se apenas as listas disponíveis aparecem aos usuários alunos|
@@ -303,6 +303,27 @@ Pré-Condições|Existência de lista(s) disponível(eis) e indisponível(eis)|
 Procedimento|1. Clicar em "Banco de listas"|
 ||2. A partir da lista apresentada, verificar se todas estão disponíveis ao usuário|
 Resultado Esperado|Espera-se que todas as listas com o status "disponível" estejam visíveis aos alunos|
+Status||
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID|TC03|
+-----|------|
+Descrição|Testar a edição de um dado da lista|
+Objetivo|Testar se cada campo da lista está sendo editado de maneira correta|
+Requisitos|UC01|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Preta|
+Ambiente|AT01 ou AT02|
+Papéis Responsáveis|Desenvolvedor de testes|
+Pré-Condições|Existência de lista(s)|
+||Usuário do tipo administrador/professor logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. Clicar no ícone de edição da lista|
+||3. Editar um campo dos campos de edição|
+||4. Salvar edições realizadas|
+Resultado Esperado|Espera-se que o dado alterado seja salvo no banco de dados|
 Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
