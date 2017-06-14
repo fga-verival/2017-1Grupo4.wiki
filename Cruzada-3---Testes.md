@@ -41,16 +41,16 @@ O administrador criará novas listas de exercícios, adicionará novas perguntas
 ## 3. Especificação de Caso de Uso
 
 ### 3.1 Manter nova lista 
-###### 1. Descrição
+#### 1. Descrição
 Este Caso de uso tem como objetivo criar, deletar, editar de uma nova lista de exercícios.
 
-###### 2. Atores
+#### 2. Atores
 - Administrador
 
-###### 3. Pré-condição
+#### 3. Pré-condição
 O administrador deverá estar logado no sistema.
 
-###### 4. Fluxo de Eventos 
+#### 4. Fluxo de Eventos 
 
 - **Fluxo Principal**
 
@@ -69,7 +69,7 @@ O administrador deverá estar logado no sistema.
 
 - **Fluxo Alternativo**
 
-###### [FA01] - Criar uma nova lista de exercícios
+#### [FA01] - Criar uma nova lista de exercícios
 A partir do passo 3:
 FA01.1 - O sistema irá apresentar um formulário com as informações: Título da Lista, Descrição da lista, Matéria associada, Disponibilidade da lista, Questões da Lista.
 
@@ -80,7 +80,7 @@ FA01.3 - O ator irá concluir a criação da lista ao clicar em "Criar Lista". P
 FA01.4 - O sistema salva as informações preenchidas e retorna ao passo 3 do fluxo básico.
 
 
-###### [FA02] - Atualizar/Editar dados de uma lista de exercícios
+#### [FA02] - Atualizar/Editar dados de uma lista de exercícios
 
 A partir do passo 3:
 
@@ -93,7 +93,7 @@ FA02.3 - O ator irá confirmar as alterações ao clicar em "Salvar Lista". Flux
 FA02.4 - O sistema salva as informações preenchidas e retorna ao passo 3 do fluxo básico.
 
 
-###### [FA03] - Excluir uma lista de exercícios
+#### [FA03] - Excluir uma lista de exercícios
 
 A partir do passo 3:
 
@@ -130,14 +130,14 @@ FE02.2 - O caso de uso retorna para o passo 3 do fluxo básico.
 
 
 ### 3.2 Gerenciar disponibilidade de uma lista
-###### 1. Descrição
+#### 1. Descrição
 Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para que os alunos possam respondê-la.
-###### 2. Atores
+#### 2. Atores
 - Administrador
-###### 3. Pré-condição
+#### 3. Pré-condição
 - O administrador deverá estar logado no sistema.
 - A lista deverá estar criada.
-###### 4. Fluxo de Eventos 
+#### 4. Fluxo de Eventos 
 
 - **Fluxo Principal**
 1 -  O administrador clica no campo de banco de listas de exercícios.
@@ -159,11 +159,11 @@ Não há fluxos alternativos
 Não há fluxos de exceção
 
 ### 3.3 Verificar as estatísticas de uma lista de exercícios
-###### 1. Descrição
+### 1. Descrição
 Este caso de uso tem como objetivo disponibilizar os dados estatísticos das listas de exercícios já respondidas pelos alunos, a fim de que os mesmos sejam avaliados.
-###### 2. Atores
+#### 2. Atores
 - Administrador
-###### 3. Pré-condição
+#### 3. Pré-condição
 - O administrador deverá estar logado no sistema.
 - A lista deverá estar criada e respondida pelos alunos.
 
@@ -185,28 +185,28 @@ Não há fluxos alternativos
 
 <a name="NaoFuncionais"></a>
 ## 4. Requisitos Não-Funcionais
-#### RNF 01 - Usabilidade
+### RNF 01 - Usabilidade
 * A aplicação deverá possuir um design responsivo;
 * A administrador deverá ser capaz de manipular lista de questões após não mais que 30 minutos de orientação.
 
-#### RNF 02 - Compatibilidade
+### RNF 02 - Compatibilidade
 * A aplicação deverá ser compatível com todos os sistemas operacionais mobile (iOS, Android, Windows Phone), e também com browser's Google Chrome, Mozilla e Explorer.
 
-#### RNF 03 - Integridade/Segurança
+### RNF 03 - Integridade/Segurança
 * Apenas usuários classificados como "Professor" possuirão acesso como administrador para manipular listas de questões, tais como: adicionar, remover, corrigir pontuação;
 
-#### RNF 04 - Disponibilidade
+### RNF 04 - Disponibilidade
 * A aplicação deverá estar disponível 99.8% do tempo no período de segundas-feiras às sextas-feiras entre 06h a 00h; e durante finais de semana, a porcentagem de disponibilidade deverá ser de 98%, independente do horário.
 
-#### RNF 05 - Volume de Utilização
+### RNF 05 - Volume de Utilização
 * A aplicação deverá suportar, no máximo, 150 usuários simultâneos com degradação de de desempenho de 7% em qualquer operação.
 
 <a name="Mensagens"></a>
 ## 5. Mensagens
-#### Exclusão: 
+### Exclusão: 
 M01 - Assim que o administrador selecionar a opção de excluir uma lista de exercício, deverá aparecer a mensagem "Você realmente deseja apagar essa lista?"
 
-#### Edição:
+### Edição:
 M02 -  Quando o administrador editar alguma lista de exercícios, deverá aparecer a mensagem "Você deseja salvar as modificações feitas?"
 
 <a name="Estrategia"></a>
