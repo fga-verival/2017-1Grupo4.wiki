@@ -110,6 +110,14 @@ Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para q
 ###### 6. Fluxo de Exceção
 
 ## 4. Requisitos Não-funcionais
+#### RNF 01 - Usabilidade
+* Uso de design responsivo nas interfaces gráficas: a aplicação deverá possuir um design responsivo, e se comportar de maneira igual independente da plataforma utilizada (Tablet, Browser, Smartphone).
+
+#### RNF 02 - Compatibilidade
+* Compatibilidade com sistema operacional iOS, Android e Windows Phone: a aplicação deverá ser compatível com todos os sistemas operacionais mobile.
+
+#### RNF 03 - Desempenho
+* 
 
 ## 5. Mensagens
 
