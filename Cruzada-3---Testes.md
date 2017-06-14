@@ -58,11 +58,11 @@ O administrador deverá estar logado no sistema.
 
 2 -  O sistema irá mostrar as listas já criadas
 
-5 - O administrador será redirecionado para o banco de listas, onde serão apresentadas as seguintes opções:
+3 - O administrador será redirecionado para o banco de listas, onde serão apresentadas as seguintes opções:
 
-        5.1 - Criar uma nova lista de exercícios [FA01]
-        5.2 - Atualizar/Editar dados de uma lista de exercícios [FA02]
-        5.2 - Excluir uma lista de exercícios [FA03]
+        3.1 - Criar uma nova lista de exercícios [FA01]
+        3.2 - Atualizar/Editar dados de uma lista de exercícios [FA02]
+        3.2 - Excluir uma lista de exercícios [FA03]
 
 - **Fluxo Alternativo**
 
@@ -93,9 +93,12 @@ Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para q
 4 - O administrador é redirecionado para a pagina de edição da lista
 
 5 - O administrador altera a lista para "disponível", e então ele pode:
+
         5.1 - Salvar a alteração da lista de exercícios [FA01]
         5.2 - Cancelar a alteração da lista de exercícios [FA02]
+
 - **Fluxo Alternativo**
+
 ###### [FA01] - Salvar a alteração da lista de exercícios
 
 ###### [FA02] - Cancelar a alteração da lista de exercícios
@@ -123,6 +126,7 @@ Este caso de uso tem como objetivo disponibilizar os dados estatísticos das lis
 4 - O administrador é redirecionado para a página de visualização de estatísticas da lista
 
 - **Fluxo Alternativo**
+
 Não há fluxos alternativos
 
 <a name="NaoFuncionais"></a>
