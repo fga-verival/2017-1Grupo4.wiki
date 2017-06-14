@@ -122,7 +122,7 @@ Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para q
 ###### 6. Fluxo de Exceção
 
 <a name="NaoFuncionais"></a>
-## 4. Requisitos Não-funcionais
+## 4. Requisitos Não-Funcionais
 #### RNF 01 - Usabilidade
 * A aplicação deverá possuir um design responsivo;
 * A administrador deverá ser capaz de manipular lista de questões após não mais que 30 minutos de orientação.
