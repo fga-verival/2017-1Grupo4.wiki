@@ -111,13 +111,20 @@ Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para q
 
 ## 4. Requisitos Não-funcionais
 #### RNF 01 - Usabilidade
-* Uso de design responsivo nas interfaces gráficas: a aplicação deverá possuir um design responsivo, e se comportar de maneira igual independente da plataforma utilizada (Tablet, Browser, Smartphone).
+* A aplicação deverá possuir um design responsivo;
+* A administrador deverá ser capaz de manipular lista de questões após não mais que 30 minutos de orientação.
 
 #### RNF 02 - Compatibilidade
-* Compatibilidade com sistema operacional iOS, Android e Windows Phone: a aplicação deverá ser compatível com todos os sistemas operacionais mobile.
+* A aplicação deverá ser compatível com todos os sistemas operacionais mobile (iOS, Android, Windows Phone), e também com browser's Google Chrome, Mozilla e Explorer.
 
-#### RNF 03 - Desempenho
-* 
+#### RNF 03 - Integridade/Segurança
+* Apenas usuários classificados como "Professor" possuirão acesso como administrador para manipular listas de questões, tais como: adicionar, remover, corrigir pontuação;
+
+#### RNF 04 - Disponibilidade
+* A aplicação deverá estar disponível 99.8% do tempo no período de segundas-feiras às sextas-feiras entre 06h a 00h; e durante finais de semana, a porcentagem de disponibilidade deverá ser de 98%, independente do horário.
+
+#### RNF 05 - Volume de Utilização
+* A aplicação deverá suportar, no máximo, 150 usuários simultâneos com degradação de de desempenho de 7% em qualquer operação.
 
 ## 5. Mensagens
 
