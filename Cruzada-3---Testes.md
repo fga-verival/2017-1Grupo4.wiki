@@ -149,13 +149,13 @@ Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para q
 <a name="Estrategia"></a>
 ## 6. Estratégia de Testes
 
-#### 6.1 Níveis de Testes
+### 6.1 Níveis de Testes
 
 - Teste de Unidade: têm	como objetivo verificar	o menor	elemento testável de um	software.	
 
 - Teste de Aceitação: consiste	em elaborar os	casos	de testes não somente para demonstrar que os requisitos foram satisfeitos, mas também para avaliar	o quão satisfeitos eles	foram.
 
-#### 6.2 Tipos de Testes
+### 6.2 Tipos de Testes
 
 - Testes funcionais: testes destinados	a validar as funções do	produto	ou componente de software conforme as especificações de requisitos funcionais.	
 
@@ -163,17 +163,17 @@ Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para q
 
 - Teste de volume: testa o comportamento do sistema operando com o volume “normal”  de dados  e transações envolvendo o banco de dados durante um longo período de tempo
 
-#### 6.3 Técnicas usadas
+### 6.3 Técnicas usadas
 
 - Caixa branca: avalia todo o conteúdo do programa sendo testado
 
 - Caixa preta: valida se o software atende aos requisitos externos sem levar em conta os caminhos de execução tomados para atender cada requisito
 
-#### 6.4 Ferramentas
+### 6.4 Ferramentas
 
-#### 6.5 Ambiente de Testes
+### 6.5 Ambiente de Testes
 
-#### 6.6 Produtos gerados
+### 6.6 Produtos gerados
 
 - Roteiro de Testes: documento que será gerado com base nas especificações de caso de uso.
 
