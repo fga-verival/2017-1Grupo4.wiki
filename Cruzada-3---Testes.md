@@ -40,7 +40,7 @@ O cliente criará novas listas de exercícios, criará novas perguntas para cada
 <a name="EspecificacaoUC"></a>
 ## 3. Especificação de Caso de Uso
 
-#### 3.1 Manter nova lista 
+### 3.1 Manter nova lista 
 ###### 1. Descrição
 Este Caso de uso tem como objetivo criar, deletar, editar de uma nova lista de exercícios .
 
@@ -73,7 +73,7 @@ O administrador deverá estar logado no sistema.
 ###### [FA03] - Excluir uma lista de exercícios
 
 
-#### 3.2 Gerenciar disponibilidade de uma lista
+### 3.2 Gerenciar disponibilidade de uma lista
 ###### 1. Descrição
 Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para que os alunos possam respondê-la.
 ###### 2. Atores
@@ -102,7 +102,7 @@ Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para q
 
 - **Fluxo de Exceção**
 
-#### 3.3 Verificar as estatísticas de uma lista de exercícios
+### 3.3 Verificar as estatísticas de uma lista de exercícios
 ###### 1. Descrição
 
 ###### 2. Atores
