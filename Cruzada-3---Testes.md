@@ -307,6 +307,221 @@ Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
+ID|TCXX|
+-----|------|
+Descrição|Testar apresentação das listas ao administrador|
+Objetivo|Verificar se as listas, disponíveis ou não estão sendo exibidas ao usuário administrador|
+Requisitos|UC01|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa|
+Ambiente|AT01 ou AT02|
+Pré-Condições|Existência de lista(s) disponível(eis) e indisponível(eis)|
+||Usuário do tipo administrador logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. Verificar se as listas estão sendo exibidas|
+Resultado Esperado|Espera-se a exibição de todas as listas cadastradas no banco, disponíveis ou não|
+Status||
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID|TCXX|
+-----|------|
+Descrição|Testar criação de listas|
+Objetivo|Testar a criação de lista com todos os campos preenchidos corretamente|
+Requisitos|3.1 - FA01 - UC01|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Preta|
+Ambiente|AT01 ou AT02|
+Pré-Condições|Usuário do tipo administrador logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. Clicar em "Criar nova lista"|
+||3. Preencher todos os dados corretamente,com os seguintes dados:| 
+||Título da Lista: Lista 01|
+||Descrição da lista: Isso é uma lista de teste|
+||Matéria associada: Medição e Análise|
+||Disponibilidade da lista: Disponível|
+||Questões da Lista: Questão 1 (Descrição: Questão 1, Alternativas: [A, B, C, D], Correta: A)|
+Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
+||2. O sistema irá confirmar a criação da lista|
+||3. O sistema irá criar a lista no banco de dados|
+||4. A lista estará disponível na listagem de listas do banco de dados|
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID|TCXX|
+-----|------|
+Descrição|Testar criação de listas|
+Objetivo|Testar a criação de lista com o campo "Título" vazio|
+Requisitos|3.1 - FA01 - UC01|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Preta|
+Ambiente|AT01 ou AT02|
+Pré-Condições|Usuário do tipo administrador logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. Clicar em "Criar nova lista"|
+||3. Preencher os campos om os seguintes dados:| 
+||Título da Lista: |
+||Descrição da lista: Isso é uma lista de teste|
+||Matéria associada: Medição e Análise|
+||Disponibilidade da lista: Disponível|
+||Questões da Lista: Questão 1 (Descrição: Questão 1, Alternativas: [A, B, C, D], Correta: A)|
+Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
+||2. O sistema irá apresentar uma mensagem de erro|
+||3. O sistema não irá criar a lista descrita pelo formulário|
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID|TCXX|
+-----|------|
+Descrição|Testar criação de listas|
+Objetivo|Testar a criação de lista com o campo "Descrição" vazio|
+Requisitos|3.1 - FA01 - UC01|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Preta|
+Ambiente|AT01 ou AT02|
+Pré-Condições|Usuário do tipo administrador logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. Clicar em "Criar nova lista"|
+||3. Preencher os campos om os seguintes dados:| 
+||Título da Lista: Lista 01|
+||Descrição da lista: |
+||Matéria associada: Medição e Análise|
+||Disponibilidade da lista: Disponível|
+||Questões da Lista: Questão 1 (Descrição: Questão 1, Alternativas: [A, B, C, D], Correta: A)|
+Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
+||2. O sistema irá apresentar uma mensagem de erro|
+||3. O sistema não irá criar a lista descrita pelo formulário|
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID|TCXX|
+-----|------|
+Descrição|Testar criação de listas|
+Objetivo|Testar a criação de lista com o campo "Matéria associada" não especificado|
+Requisitos|3.1 - FA01 - UC01|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Preta|
+Ambiente|AT01 ou AT02|
+Pré-Condições|Usuário do tipo administrador logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. Clicar em "Criar nova lista"|
+||3. Preencher os campos om os seguintes dados:| 
+||Título da Lista: Lista 01|
+||Descrição da lista: Essa é uma lista de testes|
+||Matéria associada: -- Selecione --|
+||Disponibilidade da lista: Disponível|
+||Questões da Lista: Questão 1 (Descrição: Questão 1, Alternativas: [A, B, C, D], Correta: A)|
+Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
+||2. O sistema irá apresentar uma mensagem de erro|
+||3. O sistema não irá criar a lista descrita pelo formulário|
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID|TCXX|
+-----|------|
+Descrição|Testar criação de listas|
+Objetivo|Testar a criação de lista com o campo "Disponibilidade" especificado em "Disponível"|
+Requisitos|3.1 - FA01 - UC01|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Preta|
+Ambiente|AT01 ou AT02|
+Pré-Condições|Usuário do tipo administrador logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. Clicar em "Criar nova lista"|
+||3. Preencher os campos om os seguintes dados:| 
+||Título da Lista: Lista 01|
+||Descrição da lista: Essa é uma lista de testes|
+||Matéria associada: Requisitos de Software|
+||Disponibilidade da lista: Disponível|
+||Questões da Lista: Questão 1 (Descrição: Questão 1, Alternativas: [A, B, C, D], Correta: A)|
+Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
+||2. O sistema irá confirmar a criação da lista|
+||3. O sistema irá criar a lista no banco de dados|
+||4. A lista estará disponível na listagem de listas do banco de dados|
+||5. A lista recém-criada será apresentada na listagem de listas como "disponível"|
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID|TCXX|
+-----|------|
+Descrição|Testar criação de listas|
+Objetivo|Testar a criação de lista com o campo "Disponibilidade" especificado em "Indisponível"|
+Requisitos|3.1 - FA01 - UC01|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Preta|
+Ambiente|AT01 ou AT02|
+Pré-Condições|Usuário do tipo administrador logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. Clicar em "Criar nova lista"|
+||3. Preencher os campos om os seguintes dados:| 
+||Título da Lista: Lista 01|
+||Descrição da lista: Essa é uma lista de testes|
+||Matéria associada: Requisitos de Software|
+||Disponibilidade da lista: Indisponível|
+||Questões da Lista: Questão 1 (Descrição: Questão 1, Alternativas: [A, B, C, D], Correta: A)|
+Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
+||2. O sistema irá confirmar a criação da lista|
+||3. O sistema irá criar a lista no banco de dados|
+||4. A lista estará disponível na listagem de listas do banco de dados|
+||5. A lista recém-criada será apresentada na listagem de listas como "indisponível"|
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID|TCXX|
+-----|------|
+Descrição|Testar criação de listas|
+Objetivo|Testar a criação de lista com o campo "Questões da lista" com questões vazias|
+Requisitos|3.1 - FA01 - UC01|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Preta|
+Ambiente|AT01 ou AT02|
+Pré-Condições|Usuário do tipo administrador logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. Clicar em "Criar nova lista"|
+||3. Preencher os campos om os seguintes dados:| 
+||Título da Lista: Lista 01|
+||Descrição da lista: Essa é uma lista de testes|
+||Matéria associada: -- Selecione --|
+||Disponibilidade da lista: Disponível|
+||Questões da Lista: Questão 1 (Descrição: , Alternativas: [], Correta: )|
+Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
+||2. O sistema irá apresentar uma mensagem de erro específico de questão vazia|
+||3. O sistema não irá criar a lista descrita pelo formulário|
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID|TCXX|
+-----|------|
+Descrição|Testar criação de listas|
+Objetivo|Testar a criação de lista com o campo "Questões da lista" sem questões|
+Requisitos|3.1 - FA01 - UC01|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Preta|
+Ambiente|AT01 ou AT02|
+Pré-Condições|Usuário do tipo administrador logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. Clicar em "Criar nova lista"|
+||3. Preencher os campos om os seguintes dados:| 
+||Título da Lista: Lista 01|
+||Descrição da lista: Essa é uma lista de testes|
+||Matéria associada: -- Selecione --|
+||Disponibilidade da lista: Disponível|
+||Questões da Lista: |
+Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
+||2. O sistema irá apresentar uma mensagem de erro específico de não existem questões para a lista|
+||3. O sistema não irá criar a lista descrita pelo formulário|
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
 ID|TC03|
 -----|------|
 Descrição|Testar a edição de um dado da lista|
