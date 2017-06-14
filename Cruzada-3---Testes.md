@@ -348,6 +348,26 @@ Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
+ID|CT03|
+-----|------|
+Descrição|Testar dados estatísticos referentes à quantidade de erros e acertosde questões em listas respondidas|
+Objetivo|Testar se o número de erros e acertos apresentado é coerente|
+Requisitos|UC03|
+Foco de Qualidade|Funcionalidade|
+Nível|Unidade|
+Técnica|Caixa Preta|
+Ambiente|AT01 ou AT02|
+Papéis Responsáveis|Desenvolvedor de testes|
+Pré-Condições|Existência de lista(s) respondida(s)|
+||Existência de lista(s) finalizada(s)|
+||Usuário do tipo administrador/professor logado|
+Procedimento|1. Clicar em "Estatísticas"|
+||2. Verificar os dados gerados em relatório.|
+Resultado Esperado|Espera-se que número de erros e acertos apresentados no relatório estejam de acordo com a real situação das listas respondidas.|
+Status||
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
 ID|TC03|
 -----|------|
 Descrição|Habilitar/Desabilitar lista disponível para administrador|
