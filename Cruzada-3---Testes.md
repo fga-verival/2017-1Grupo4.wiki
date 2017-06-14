@@ -29,11 +29,11 @@ No primeiro passo, os alunos devem completar os materiais preparatórios antes d
 
 O Administrador(Professor) deste projeto está aplicando esta metodologia em suas aulas, "Medição e análise" e "Requisitos de Software". Para alcançar o sucesso ou ajudar a aplicação da metodologia, o administrador precisa de uma solução de software que simplifique o passo dois do TBL.
 
-#### 2.1 Conteúdo do Software
+### 2.1 Conteúdo do Software
 
 A solução de software que será desenvolvida concentra-se no segundo passo do TBL. Isso significa que está focado em simplificar IRAT e RAT e fornecer maneiras para o administrador(Professor) medir o desempenho das turmas e gerenciá-las também.
 
-#### 2.2 Funcionalidade escolhida
+### 2.2 Funcionalidade escolhida
 
 O administrador criará novas listas de exercícios, adicionará novas perguntas para cada lista, irá fazer gerência de disponibilidade das listas e verificará as estatísticas de cada lista. A maior grupo de usuários, os alunos, poderá responder as listas disponíveis em dois modos diferentes: individual e colaborativo (em grupo).
 
