@@ -1,3 +1,13 @@
+# Sumário
+1. <a href="#Objetivo">Objetivo</a>
+1. <a href="#Descricao">Descrição</a>
+1. <a href="#EspecificacaoUC">Especificação de Caso de Uso</a>
+1. <a href="#NaoFuncionais">Requisitos Não-Funcionais</a>
+1. <a href="#Mensagens">Mensagens</a>
+1. <a href="#Estrategia">Estratégia de Testes</a>
+1. <a href="#Roteiro">Roteiro de Testes</a>
+
+<a name="Objetivo"></a>
 ## 1. Objetivo
 O objetivo desse trabalho é testar a funcionalidade de 'Manter lista de questões' do trabalho que está sendo desenvolvido na matéria de Técnicas de Programação. O aplicativo de chama TeamBasedLearningApp.
 
@@ -10,6 +20,7 @@ ambientes de testes a serem usados, além de como será feito o acompanhamento
 dos testes a serem executados.
 * O roteiro dos testes a serem feitos contendo a lista dos casos de testes identificados
 
+<a name="Descricao"></a>
 ## 2. Descrição do Software escolhido
 
 A aprendizagem baseada em equipe é uma estratégia de ensino de aprendizagem colaborativa que se concentra em um ciclo de três passos: preparação; Garantia de preparação na classe e exercício centrado na aplicação.
@@ -26,6 +37,7 @@ A solução de software que será desenvolvida concentra-se no segundo passo do 
 
 O cliente criará novas listas de exercícios, criará novas perguntas para cada lista, gerenciará a disponibilidade das listas e verá as estatísticas de cada lista. A maioria dos usuários, os alunos, poderá atender as listas disponíveis em dois modos diferentes: individual e colaborativo (em grupo).
 
+<a name="EspecificacaoUC"></a>
 ## 3. Especificação de Caso de Uso
 
 #### 3.1 Manter nova lista 
@@ -109,6 +121,7 @@ Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para q
 
 ###### 6. Fluxo de Exceção
 
+<a name="NaoFuncionais"></a>
 ## 4. Requisitos Não-funcionais
 #### RNF 01 - Usabilidade
 * A aplicação deverá possuir um design responsivo;
@@ -126,12 +139,14 @@ Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para q
 #### RNF 05 - Volume de Utilização
 * A aplicação deverá suportar, no máximo, 150 usuários simultâneos com degradação de de desempenho de 7% em qualquer operação.
 
+<a name="Mensagens"></a>
 ## 5. Mensagens
 
 - Exclusão: assim que o administrador selecionar a opção de excluir uma lista de exercício, deverá aparecer a mensagem "Você realmente deseja apagar essa lista?"
 
 - Edição: quando o administrador editar alguma lista de exercícios, deverá aparecer a mensagem "Você deseja salvar as modificações feitas?"
 
+<a name="Estrategia"></a>
 ## 6. Estratégia de Testes
 
 #### 6.1 Níveis de Testes
@@ -164,6 +179,7 @@ Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para q
 
 - Resultado de Teste: documento que será gerado com os resultados da execução de cada roteiro de teste.
 
+<a name="Roteiro"></a>
 ## 7. Roteiro de testes
 
 ID|x|
