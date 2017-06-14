@@ -84,27 +84,23 @@ Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para q
 ###### 4. Fluxo de Eventos 
 
 - **Fluxo Principal**
-
 1 -  O administrador clica no campo de banco de listas de exercícios.
 
-2 -  O sistema irá mostrar as listas já criadas
+2 -  O sistema irá mostrar as listas já criadas e, no rodapé, conterá um botão do tipo 
 
-3 - O administrador clica em Atualizar/Editar dados de uma lista de exercícios
+3 - O administrador clica no botão para mudar a lista de indisponível para disponível ou vice-versa.
 
-4 - O administrador é redirecionado para a pagina de edição da lista
+4 - O administrador altera a lista para "disponível", e então ele pode:
 
-5 - O administrador altera a lista para "disponível", e então ele pode:
-
-        5.1 - Salvar a alteração da lista de exercícios [FA01]
-        5.2 - Cancelar a alteração da lista de exercícios [FA02]
+5 - A lista é salva automaticamente após o clique do administrador.
 
 - **Fluxo Alternativo**
 
-###### [FA01] - Salvar a alteração da lista de exercícios
-
-###### [FA02] - Cancelar a alteração da lista de exercícios
+Não há fluxos alternativos
 
 - **Fluxo de Exceção**
+
+Não há fluxos de exceção
 
 ### 3.3 Verificar as estatísticas de uma lista de exercícios
 ###### 1. Descrição
