@@ -272,19 +272,22 @@ Foram escolhidos sistemas operacionais que ainda estão sendo utilizados em gran
 <a name="Regras"></a>
 ## 7. Regras de negócio
 
-** 7.1 - Alternativa**
+**7.1 - Alternativa**
+
 Item|Descrição|Tipo|Obrigatório|
 -----|-------|------|-----------|
 Descrição|Descrição da alternativa|String|Sim|
 Pontuação|Definida por ser a correta ou não|Inteiro|Sim|
 
-** 7.2 - Questão**
+**7.2 - Questão**
+
 Item|Descrição|Tipo|Obrigatório|
 -----|-------|------|-----------|
 Descrição|Descrição da questão|String|Sim|
 Alternativas|Lista de alternativas da questão|Array<Alternativas>|Sim|
 
-** 7.3 - Lista**
+**7.3 - Lista**
+
 Item|Descrição|Tipo|Obrigatório|
 -----|-------|------|-----------|
 Descrição|Descrição da lista|String|Sim|
