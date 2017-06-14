@@ -280,7 +280,7 @@ Foco de Qualidade|Funcionalidade|
 Nível|Funcional|
 Técnica|Caixa Preta de testes|
 Pré-Condições|Existência de lista(s) disponível(eis) e indisponível(eis)|
-||Usuário do tipo aluno logado|
+||Usuário do tipo aluno ou administrador logado|
 Procedimento|1. Clicar em "Banco de listas"|
 ||2. Verificar se a lista de listas está sendo exibida|
 Resultado Esperado|Espera-se a exibição das listas|
@@ -291,7 +291,7 @@ Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 ID|CT02|
 -----|------|
 Descrição|Testar disponibilidade das listas|
-Objetivo|Testar se apenas as listas disponíveis aparecem aos usuários comuns|
+Objetivo|Testar se apenas as listas disponíveis aparecem aos usuários alunos|
 Requisitos|UC01|
 Foco de Qualidade|Funcionalidade|
 Nível|Funcional|
@@ -302,7 +302,7 @@ Pré-Condições|Existência de lista(s) disponível(eis) e indisponível(eis)|
 ||Usuário do tipo aluno logado|
 Procedimento|1. Clicar em "Banco de listas"|
 ||2. A partir da lista apresentada, verificar se todas estão disponíveis ao usuário|
-Resultado Esperado|Espera-se que todas as listas estejam como disponíveis aos alunos|
+Resultado Esperado|Espera-se que todas as listas com o status "disponível" estejam visíveis aos alunos|
 Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
