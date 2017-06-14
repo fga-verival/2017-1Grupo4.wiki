@@ -307,7 +307,7 @@ Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TCXX|
+ID|TC03|
 -----|------|
 Descrição|Testar apresentação das listas ao administrador|
 Objetivo|Verificar se as listas, disponíveis ou não estão sendo exibidas ao usuário administrador|
@@ -325,7 +325,7 @@ Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TCXX|
+ID|TC04|
 -----|------|
 Descrição|Testar criação de listas|
 Objetivo|Testar a criação de lista com todos os campos preenchidos corretamente|
@@ -350,7 +350,7 @@ Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TCXX|
+ID|TC05|
 -----|------|
 Descrição|Testar criação de listas|
 Objetivo|Testar a criação de lista com o campo "Título" vazio|
@@ -374,7 +374,7 @@ Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TCXX|
+ID|TC06|
 -----|------|
 Descrição|Testar criação de listas|
 Objetivo|Testar a criação de lista com o campo "Descrição" vazio|
@@ -398,7 +398,7 @@ Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TCXX|
+ID|TC07|
 -----|------|
 Descrição|Testar criação de listas|
 Objetivo|Testar a criação de lista com o campo "Matéria associada" não especificado|
@@ -422,7 +422,7 @@ Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TCXX|
+ID|TC08|
 -----|------|
 Descrição|Testar criação de listas|
 Objetivo|Testar a criação de lista com o campo "Disponibilidade" especificado em "Disponível"|
@@ -448,7 +448,7 @@ Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TCXX|
+ID|TC09|
 -----|------|
 Descrição|Testar criação de listas|
 Objetivo|Testar a criação de lista com o campo "Disponibilidade" especificado em "Indisponível"|
@@ -474,7 +474,7 @@ Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TCXX|
+ID|TC10|
 -----|------|
 Descrição|Testar criação de listas|
 Objetivo|Testar a criação de lista com o campo "Questões da lista" com questões vazias|
@@ -498,7 +498,7 @@ Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TCXX|
+ID|TC11|
 -----|------|
 Descrição|Testar criação de listas|
 Objetivo|Testar a criação de lista com o campo "Questões da lista" sem questões|
@@ -522,7 +522,7 @@ Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TCXX|
+ID|TC12|
 -----|------|
 Descrição|Testar criação de listas|
 Objetivo|Testar a criação de lista com o campo "Questões da lista" com uma questão sem o campo "Descrição"|
@@ -546,7 +546,7 @@ Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TCXX|
+ID|TC13|
 -----|------|
 Descrição|Testar criação de listas|
 Objetivo|Testar a criação de lista com o campo "Questões da lista" com uma questão com a quantidade de alternativas inválidas|
@@ -570,7 +570,7 @@ Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TCXX|
+ID|TC14|
 -----|------|
 Descrição|Testar criação de listas|
 Objetivo|Testar a criação de lista com o campo "Questões da lista" com uma questão sem alternativas|
@@ -594,7 +594,7 @@ Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TCXX|
+ID|TC15|
 -----|------|
 Descrição|Testar criação de listas|
 Objetivo|Testar a criação de lista com o campo "Questões da lista" com uma questão sem uma alternativa correta|
@@ -618,7 +618,7 @@ Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TCXX|
+ID|TC16|
 -----|------|
 Descrição|Testar criação de listas|
 Objetivo|Testar a criação de lista com o campo "Questões da lista" com uma questão com uma alternativa correta inválida|
@@ -642,7 +642,7 @@ Resultado Esperado|1. O sistema irá mostrar a página de criação de listas|
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TC03|
+ID|TC17|
 -----|------|
 Descrição|Testar a edição de um dado da lista|
 Objetivo|Testar se cada campo da lista está sendo editado de maneira correta|
@@ -663,7 +663,7 @@ Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|CT03|
+ID|TC18|
 -----|------|
 Descrição|Testar dados estatísticos referentes ao número de listas respondidas|
 Objetivo|Testar se o número de listas respondidas é coerente|
@@ -683,7 +683,7 @@ Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|CT03|
+ID|TC19|
 -----|------|
 Descrição|Testar dados estatísticos referentes à quantidade de erros e acertosde questões em listas respondidas|
 Objetivo|Testar se o número de erros e acertos apresentado é coerente|
@@ -703,7 +703,7 @@ Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TC03|
+ID|TC20|
 -----|------|
 Descrição|Habilitar/Desabilitar lista disponível para administrador|
 Objetivo|Testar se o botão habilitar/desabilitar lista esteja disponível para usuários do tipo professor|
@@ -722,7 +722,7 @@ Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TC03|
+ID|TC21|
 -----|------|
 Descrição|Habilitar/Desabilitar lista indisponível para usuário comum|
 Objetivo|Testar se o botão habilitar/desabilitar lista esteja indisponível para usuários do tipo aluno|
@@ -741,7 +741,7 @@ Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID|TC03|
+ID|TC22|
 -----|------|
 Descrição|Testar a mudança de disponibilidade de uma lista|
 Objetivo|Testar se a lista troca seu status de disponibilidade quando o botão é acionado|
