@@ -273,9 +273,26 @@ Foram escolhidos sistemas operacionais que ainda estão sendo utilizados em gran
 
 ID||
 -----|------|
+Descrição|CT00X - Testar apresentação das listas|
+Objetivo|Verificar se as listas estão sendo exibidas ao usuário|
+Requisitos|UC01|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Preta de testes|
+Pré-Condições|Existência de lista(s) disponível(eis) e indisponível(eis)|
+||Usuário do tipo aluno logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. Verificar se a lista de listas está sendo exibida|
+Resultado Esperado|Espera-se a exibição das listas|
+Status||
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID||
+-----|------|
 Descrição|CT00X - Testar disponibilidade das listas|
 Objetivo|Testar se apenas as listas disponíveis aparecem aos usuários comuns|
-Requisitos|UC02|
+Requisitos|UC01|
 Foco de Qualidade|Funcionalidade|
 Nível|Funcional|
 Técnica|Caixa Preta|
