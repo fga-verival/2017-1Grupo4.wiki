@@ -327,3 +327,22 @@ Resultado Esperado|Espera-se que o dado alterado seja salvo no banco de dados|
 Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID|CT03|
+-----|------|
+Descrição|Testar dados estatísticos gerados|
+Objetivo|Testar se os dados gerados a partir das listas respondidas pelos alunos são consistentes|
+Requisitos|UC03|
+Foco de Qualidade|Funcionalidade|
+Nível|Unidade|
+Técnica|Caixa Preta|
+Ambiente|AT01 ou AT02|
+Papéis Responsáveis|Desenvolvedor de testes|
+Pré-Condições|Existência de lista(s) respondida(s)|
+||Existência de lista(s) finalizada(s)|
+Procedimento|1. Clicar em "Estatísticas"|
+||2. A partir dos dados informados, verificar se todos estão coerentes.|
+Resultado Esperado|Espera-se que os dados estejam de acordo com todos os resultados de listas respondidas.|
+Status||
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
