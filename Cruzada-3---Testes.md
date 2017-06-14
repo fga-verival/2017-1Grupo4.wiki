@@ -204,10 +204,10 @@ Não há fluxos alternativos
 <a name="Mensagens"></a>
 ## 5. Mensagens
 #### Exclusão: 
-* Assim que o administrador selecionar a opção de excluir uma lista de exercício, deverá aparecer a mensagem "Você realmente deseja apagar essa lista?"
+M01 - Assim que o administrador selecionar a opção de excluir uma lista de exercício, deverá aparecer a mensagem "Você realmente deseja apagar essa lista?"
 
 #### Edição:
-* Quando o administrador editar alguma lista de exercícios, deverá aparecer a mensagem "Você deseja salvar as modificações feitas?"
+M02 -  Quando o administrador editar alguma lista de exercícios, deverá aparecer a mensagem "Você deseja salvar as modificações feitas?"
 
 <a name="Estrategia"></a>
 ## 6. Estratégia de Testes
