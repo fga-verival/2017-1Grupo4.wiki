@@ -215,19 +215,21 @@ Foram escolhidos sistemas operacionais que ainda estão sendo utilizados em gran
 <a name="Roteiro"></a>
 ## 7. Roteiro de testes
 
-ID|x|
+ID||
 -----|------|
-Descrição|x|
-Objetivo|x|
-Requisito|x|
-Foco de Qualidade|x|
-Nível|x|
-Técnica|x|
-Ambiente|x|
-Papéis Responsáveis|x|
-Pré-Condições|x|
-Procedimento|x|
-Resultado Esperado|x|
-Status|x|
-Descrição do Defeito ou Falha|x|
-Ponto no Ciclo de Vida que deve ser executado|x|
+Descrição|CT00X - Testar disponibilidade das listas|
+Objetivo|Testar se apenas as listas disponíveis aparecem aos usuários comuns|
+Requisitos|UC02|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Preta|
+Ambiente|AT01 ou AT02|
+Papéis Responsáveis|Desenvolvedor de testes|
+Pré-Condições|Existência de lista(s) disponível(eis) e indisponível(eis)|
+||Usuário do tipo aluno logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. A partir da lista apresentada, verificar se todas estão disponíveis ao usuário|
+Resultado Esperado|Espera-se que todas as listas estejam como disponíveis aos alunos|
+Status||
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
