@@ -177,8 +177,34 @@ Não há fluxos alternativos
 - Caixa preta: valida se o software atende aos requisitos externos sem levar em conta os caminhos de execução tomados para atender cada requisito
 
 ### 6.4 Ferramentas
+As ferramentas que deverão ser escolhidas, devem possuir suporte à tecnologia de base do sistema, Javascript. Além disso, as ferramentas devem possuir suporte aos frameworks que estão sendo utilizados no sistema: React, Redux, Meteor.
+
+Assim, as ferramentas aqui descritas estão de acordo com o framework base do sistema, Meteor. Logo, são ferramentas já utilizadas e com suporte claramente documentado.
+
+Ferramenta|Descrição|
+----------|---------|
+Mocha|Roda os testes Javascript|
+Chai|Biblioteca de verificação dos _asserts_, que funciona juntamente com o Mocha|
+Xolvio Cleaner|Faz a limpeza dos dados do banco, quando necessário|
+DBurles Factory|Cria dados falsos para serem testados, como uma _factory_|
+Faker|Cria dados falsos que são comuns em diversos aplicativos, como email ou textos|
+Hwillson Stub-Collections|Faz o _mock_ dos dados presentes no banco de dados do Meteor|
+Enzyme|Ferramenta de testes Javascript com o foco no framework React|
+Vagrant|Gerenciador de máquinas virtuais (VMs) que serão utilizadas como ambientes de teste|
 
 ### 6.5 Ambiente de Testes
+Para um maior controle do ambiente de testes, é adequado utilizar alguma forma de padronização de ambientes, onde todos os ambientes que serão utilizados são iguais para cada responsável pelos testes.
+
+Dessa forma, utilizar máquinas virtuais pré-configuradas é viável. Porém, ainda é necessário utilizar alguma ferramenta para gerenciar o uso e compartilhamento dessas VMs. Para isso, foi escolhida a ferramenta Vagrant, citada na seção anterior.
+
+Em relação aos ambientes, o sistema do lado do cliente, possui mais dependências com o navegador do que com o sistema operacional em si. Já do lado do servidor, possui mais dependência com o sistema operacional que irá fornecer base para o servidor ser executado.
+
+Software|Versão|ID|
+--------|------|----|
+Ubuntu|14.04 LTS|AT01|
+Windows|7 SP1|AT02|
+
+Foram escolhidos sistemas operacionais que ainda estão sendo utilizados em grande escala e ainda possuem algum suporte por parte da desenvolvedora do sistema. No caso do AT01, o suporte irá se estender até abril de 2019. No caso do AT02, o suporte irá se estender até 14 de janeiro de 2020.
 
 ### 6.6 Produtos gerados
 
