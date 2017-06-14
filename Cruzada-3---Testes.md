@@ -5,6 +5,7 @@
 1. <a href="#NaoFuncionais">Requisitos Não-Funcionais</a>
 1. <a href="#Mensagens">Mensagens</a>
 1. <a href="#Estrategia">Estratégia de Testes</a>
+1. <a href="#Regras">Regras de negócio</a>
 1. <a href="#Roteiro">Roteiro de Testes</a>
 
 <a name="Objetivo"></a>
