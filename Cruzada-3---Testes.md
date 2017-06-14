@@ -104,22 +104,26 @@ Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para q
 
 ### 3.3 Verificar as estatísticas de uma lista de exercícios
 ###### 1. Descrição
-
+Este caso de uso tem como objetivo disponibilizar os dados estatísticos das listas de exercícios já respondidas pelos alunos, a fim de que os mesmos sejam avaliados.
 ###### 2. Atores
-
+- Administrador
 ###### 3. Pré-condição
+- O administrador deverá estar logado no sistema.
+- A lista deverá estar criada e respondida pelos alunos.
 
 ###### 4. Fluxo de Eventos 
 
 - **Fluxo Principal**
+1 -  O administrador, já logado, clica no campo de banco de listas de exercícios.
+
+2 -  O sistema irá mostrar as listas já criadas e respondidas
+
+3 - O administrador clica em estatísticas de uma lista de exercícios
+
+4 - O administrador é redirecionado para a página de visualização de estatísticas da lista
 
 - **Fluxo Alternativo**
-
-- **Fluxo de Exceção**
-
-###### 5. Fluxo Alternativo
-
-###### 6. Fluxo de Exceção
+Não há fluxos alternativos
 
 <a name="NaoFuncionais"></a>
 ## 4. Requisitos Não-Funcionais
