@@ -54,17 +54,17 @@ O administrador deverá estar logado no sistema.
 
 - **Fluxo Principal**
 
-1 -  O administrador clica no campo de listas de exercícios.
+1. O administrador clica no campo de listas de exercícios.
 
-2 -  O sistema irá mostrar as listas já criadas
+1. O sistema irá mostrar as listas já criadas
 
-3 - O administrador será redirecionado para o banco de listas, onde serão apresentadas as seguintes opções:
+1. O administrador será redirecionado para o banco de listas, onde serão apresentadas as seguintes opções:
 
-        3.1 - Criar uma nova lista de exercícios [FA01]
-        3.2 - Atualizar/Editar dados de uma lista de exercícios [FA02]
-        3.2 - Excluir uma lista de exercícios [FA03]
+    1. Criar uma nova lista de exercícios [FA01]
+    1. Atualizar/Editar dados de uma lista de exercícios [FA02]
+    1. Excluir uma lista de exercícios [FA03]
 
-4 - O caso de uso é finalizado.
+1. O caso de uso é finalizado.
 
 
 - **Fluxo Alternativo**
