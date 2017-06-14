@@ -135,6 +135,10 @@ O administrador deverá estar logado no sistema.
 
 #### 6.6 Produtos gerados
 
+- Roteiro de Testes: documento que será gerado com base nas especificações de caso de uso.
+
+- Resultado de Teste: documento que será gerado com os resultados da execução de cada roteiro de teste.
+
 ## 7. Roteiro de testes
 
 ID|x|
