@@ -271,9 +271,9 @@ Foram escolhidos sistemas operacionais que ainda estão sendo utilizados em gran
 <a name="Roteiro"></a>
 ## 7. Roteiro de testes
 
-ID||
+ID|1|
 -----|------|
-Descrição|CT00X - Testar apresentação das listas|
+Descrição|CT01 - Testar apresentação das listas|
 Objetivo|Verificar se as listas estão sendo exibidas ao usuário|
 Requisitos|UC01|
 Foco de Qualidade|Funcionalidade|
@@ -288,9 +288,9 @@ Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
 
-ID||
+ID|2|
 -----|------|
-Descrição|CT00X - Testar disponibilidade das listas|
+Descrição|CT02 - Testar disponibilidade das listas|
 Objetivo|Testar se apenas as listas disponíveis aparecem aos usuários comuns|
 Requisitos|UC01|
 Foco de Qualidade|Funcionalidade|
