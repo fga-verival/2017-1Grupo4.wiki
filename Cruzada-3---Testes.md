@@ -141,10 +141,11 @@ Este caso de uso tem como objetivo alterar a disponibilidade de uma lista para q
 
 <a name="Mensagens"></a>
 ## 5. Mensagens
+#### Exclusão: 
+* Assim que o administrador selecionar a opção de excluir uma lista de exercício, deverá aparecer a mensagem "Você realmente deseja apagar essa lista?"
 
-- Exclusão: assim que o administrador selecionar a opção de excluir uma lista de exercício, deverá aparecer a mensagem "Você realmente deseja apagar essa lista?"
-
-- Edição: quando o administrador editar alguma lista de exercícios, deverá aparecer a mensagem "Você deseja salvar as modificações feitas?"
+#### Edição:
+* Quando o administrador editar alguma lista de exercícios, deverá aparecer a mensagem "Você deseja salvar as modificações feitas?"
 
 <a name="Estrategia"></a>
 ## 6. Estratégia de Testes
