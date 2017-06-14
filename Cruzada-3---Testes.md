@@ -346,3 +346,61 @@ Resultado Esperado|Espera-se que os dados estejam de acordo com todos os resulta
 Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID|TC03|
+-----|------|
+Descrição|Habilitar/Desabilitar lista disponível para administrador|
+Objetivo|Testar se o botão habilitar/desabilitar lista esteja disponível para usuários do tipo professor|
+Requisitos|UC02|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Preta|
+Ambiente|AT01 ou AT02|
+Papéis Responsáveis|Desenvolvedor de testes|
+Pré-Condições|Existência de lista(s)|
+||Usuário do tipo administrador/professor logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. Verificar o rodapé das listas|
+Resultados Esperados|Espera-se que o rodapé de edição esteja disponível|
+Status||
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID|TC03|
+-----|------|
+Descrição|Habilitar/Desabilitar lista indisponível para usuário comum|
+Objetivo|Testar se o botão habilitar/desabilitar lista esteja indisponível para usuários do tipo aluno|
+Requisitos|UC02|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Preta|
+Ambiente|AT01 ou AT02|
+Papéis Responsáveis|Desenvolvedor de testes|
+Pré-Condições|Existência de lista(s)|
+||Usuário do tipo aluno logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. Verificar o rodapé das listas|
+Resultados Esperados|Espera-se que o rodapé de edição esteja indisponível|
+Status||
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID|TC03|
+-----|------|
+Descrição|Testar a mudança de disponibilidade de uma lista|
+Objetivo|Testar se a lista troca seu status de disponibilidade quando o botão é acionado|
+Requisitos|UC02|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Branca|
+Ambiente|AT01 ou AT02|
+Papéis Responsáveis|Desenvolvedor de testes|
+Pré-Condições|Existência de lista(s)|
+||Usuário do tipo administrador/professor logado|
+Procedimento|1. Clicar em "Banco de listas"|
+||2. Clicar no ícone de disponibilidade da lista|
+Resultados Esperados|Mudança de disponível para indisponível ou vice-versa
+||Que o dado alterado seja salvo no banco de dados|
+Status||
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
