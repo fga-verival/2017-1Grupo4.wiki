@@ -23,19 +23,19 @@ dos testes a serem executados.
 <a name="Descricao"></a>
 ## 2. Descrição do Software escolhido
 
-A aprendizagem baseada em equipe é uma estratégia de ensino de aprendizagem colaborativa que se concentra em um ciclo de três passos: preparação; Garantia de preparação na classe e exercício centrado na aplicação.
+A aprendizagem baseada em equipe é uma estratégia de ensino de aprendizagem colaborativa que se concentra em um ciclo de três passos: preparação; Garantia de preparação da turma e exercício centrado na aplicação.
 
-No primeiro passo, os alunos devem completar os materiais preparatórios antes de uma aula, que podem ser artigos, textos, imagens e muitos outros. No segundo passo, os alunos devem fazer duas provas, teste de garantia de prontidão individual (IRAT) e teste de segurança Readines. Finalmente, o último passo é tudo sobre os alunos usando os conhecimentos adquiridos para resolver um problema ou desafio e chegar a um consenso para escolher a melhor solução das opções disponíveis.
+No primeiro passo, os alunos devem completar os materiais preparatórios antes de uma aula, que podem ser artigos, textos, imagens e muitos outros. No segundo passo, os alunos devem fazer duas provas, teste de garantia de prontidão individual (IRAT) e teste de segurança Readiness. Finalmente, o último passo é tudo sobre grupo de alunos usando os conhecimentos adquiridos para resolver um problema ou desafio e chegar a um consenso para escolher a melhor solução das opções disponíveis.
 
-O cliente deste projeto está aplicando esta metodologia em suas aulas, "Medição e análise" e "Requisitos de Software". Para alcançar o sucesso ou ajudar a aplicação da metodologia, o cliente precisa de uma solução de software que simplifique o passo dois do TBL.
+O Administrador(Professor) deste projeto está aplicando esta metodologia em suas aulas, "Medição e análise" e "Requisitos de Software". Para alcançar o sucesso ou ajudar a aplicação da metodologia, o administrador precisa de uma solução de software que simplifique o passo dois do TBL.
 
 #### 2.1 Conteúdo do Software
 
-A solução de software que será desenvolvida concentra-se no segundo passo do TBL. Isso significa que está focado em simplificar IRAT e RAT e fornecer maneiras para o cliente medir o desempenho das classes e gerenciar as classes também.
+A solução de software que será desenvolvida concentra-se no segundo passo do TBL. Isso significa que está focado em simplificar IRAT e RAT e fornecer maneiras para o administrador(Professor) medir o desempenho das turmas e gerenciá-las também.
 
 #### 2.2 Funcionalidade escolhida
 
-O cliente criará novas listas de exercícios, criará novas perguntas para cada lista, gerenciará a disponibilidade das listas e verá as estatísticas de cada lista. A maioria dos usuários, os alunos, poderá atender as listas disponíveis em dois modos diferentes: individual e colaborativo (em grupo).
+O administrador criará novas listas de exercícios, adicionará novas perguntas para cada lista, irá fazer gerência de disponibilidade das listas e verificará as estatísticas de cada lista. A maior grupo de usuários, os alunos, poderá responder as listas disponíveis em dois modos diferentes: individual e colaborativo (em grupo).
 
 <a name="EspecificacaoUC"></a>
 ## 3. Especificação de Caso de Uso
