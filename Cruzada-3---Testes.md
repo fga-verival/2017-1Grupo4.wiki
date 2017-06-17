@@ -191,7 +191,7 @@ Não há fluxos alternativos
 * A administrador deverá ser capaz de manipular lista de questões após não mais que 30 minutos de orientação.
 
 ### RNF 02 - Compatibilidade
-* A aplicação deverá ser compatível com todos os sistemas operacionais mobile (iOS, Android, Windows Phone), e também com browser's Google Chrome, Mozilla e Explorer.
+* A aplicação deverá ser compatível com todos os sistemas operacionais mobile (iOS, Android, Windows Phone), e também com browser's Google Chrome, Mozilla e Explorer. A base dos navegadores é a mesma não importando o sistema operacional, portanto os testes em navegadores serão mais focados nos mesmos.
 
 ### RNF 03 - Integridade/Segurança
 * Apenas usuários classificados como "Professor" possuirão acesso como administrador para manipular listas de questões, tais como: adicionar, remover, corrigir pontuação;
@@ -200,7 +200,14 @@ Não há fluxos alternativos
 * A aplicação deverá estar disponível 99.8% do tempo no período de segundas-feiras às sextas-feiras entre 06h a 00h; e durante finais de semana, a porcentagem de disponibilidade deverá ser de 98%, independente do horário.
 
 ### RNF 05 - Volume de Utilização
-* A aplicação deverá suportar, no máximo, 150 usuários simultâneos com degradação de de desempenho de 7% em qualquer operação.
+* A aplicação deverá suportar, no máximo, 150 usuários simultâneos com degradação de de desempenho de 7% em qualquer operação. Para esta proporção utilizaremos um indicador com várias métricas de desempenho de ferramentas utilizadas na aplicação, as métricas envolvidas serão: Diferença do consumo da CPU causada pelos processos da aplicação, tempo médio de inserção e consulta no banco de dados, latência do servidor e média dos tempos das transações: tempos de requisição e resposta, esses valores são calculados em estado ótimo: menos de 10 usuários simultâneos e em estado de stress: 150 usuários simultâneos. A partir deste valor será calculado a razão entre a métrica calculada em estado de stress e a métrica anterior subtraindo um e multiplicando por 100 para obter a porcentagem:
+
+![Indicador de desempenho](http://i63.tinypic.com/1y1wrr.gif)
+
+*MS* = Métricas no estado de stress
+*MN* = Métricas em estado normal
+
+Este valor é tolerável até -7%, é importante ressaltar que *MS* e *MN* é a soma de todas as métricas anteriormente citadas.
 
 <a name="Mensagens"></a>
 ## 5. Mensagens
@@ -247,6 +254,7 @@ DBurles Factory|Cria dados falsos para serem testados, como uma _factory_|
 Faker|Cria dados falsos que são comuns em diversos aplicativos, como email ou textos|
 Hwillson Stub-Collections|Faz o _mock_ dos dados presentes no banco de dados do Meteor|
 Enzyme|Ferramenta de testes Javascript com o foco no framework React|
+Travis|Ferramente de auxílio a Integração Contínua
 Vagrant|Gerenciador de máquinas virtuais (VMs) que serão utilizadas como ambientes de teste|
 
 ### 6.5 Ambiente de Testes
@@ -255,6 +263,8 @@ Para um maior controle do ambiente de testes, é adequado utilizar alguma forma 
 Dessa forma, utilizar máquinas virtuais pré-configuradas é viável. Porém, ainda é necessário utilizar alguma ferramenta para gerenciar o uso e compartilhamento dessas VMs. Para isso, foi escolhida a ferramenta Vagrant, citada na seção anterior.
 
 Em relação aos ambientes, o sistema do lado do cliente, possui mais dependências com o navegador do que com o sistema operacional em si. Já do lado do servidor, possui mais dependência com o sistema operacional que irá fornecer base para o servidor ser executado.
+
+Os testes serão automatizados por ambientes, utilizando o Vagrant para mudar cada ambiente, para facilitar tanto a automação dos testes como o controle de versão utilizaremos a integração contínua, sendo chamados os mesmos testes porém separando por *jobs*, no caso cada job representará o cenário de um ambiente.
 
 Software|Versão|ID|
 --------|------|----|
@@ -786,6 +796,27 @@ Procedimento|1. Clicar em "Banco de listas"|
 ||2. Clicar no ícone de disponibilidade da lista|
 Resultados Esperados|Mudança de disponível para indisponível ou vice-versa
 ||Que o dado alterado seja salvo no banco de dados|
+Status||
+Descrição do Defeito ou Falha||
+Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
+
+ID|TC23|
+-----|------|
+Descrição|Testar interavalos de notas|
+Objetivo|Testar se as notas das questões estão sendo calculadas e armazenadas corretamente|
+Foco de Qualidade|Funcionalidade|
+Nível|Funcional|
+Técnica|Caixa Branca|
+Ambiente|AT01 ou AT02|
+Papéis Responsáveis|Desenvolvedor de testes|
+Pré-Condições|Existência de lista(s)|
+||Usuário do tipo aluno logado|
+Procedimento|1. Clicar em "Banco de lista"|
+||2. Selecionar alguma lista|
+||3. Responder questão|
+Resultados Esperados|Que a nota da questão seja calculada de acordo com a quantidade distribuída pelo usuário na questão correta
+||Que a nota esteja entre o intrvalo de 1 a 4
+||Que a nota seja adicionada ao desempenho do usuário|
 Status||
 Descrição do Defeito ou Falha||
 Ponto no Ciclo de Vida que deve ser executado|Testes e Integração|
