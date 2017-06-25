@@ -1,8 +1,8 @@
 # Sumário
-1. <a href="#Objetivo">Introdução</a>
-2. <a href="#Objetivo">ICS</a>
-3. <a href="#Objetivo">Checklist</a>
-4. <a href="#Objetivo">Conformidade dos artefatos</a>
+1. <a href="#Introdução">Introdução</a>
+2. <a href="#ICS">ICS</a>
+3. <a href="#Checklist">Checklist</a>
+4. <a href="#Conformidade dos artefatos">Conformidade dos artefatos</a>
 
 # Introdução
 
