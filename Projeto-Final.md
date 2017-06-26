@@ -59,6 +59,11 @@ Segundo Pressman, a qualidade de software é definida como “conformidade com r
 
 Abaixo consta uma tabela com as histórias de usuário, suas respectivas descrições, critérios de aceitação e se o critério de aceitação é cumprido na implementação, isto é, no código-fonte da aplicação.
 
+Para que fosse possível chegar a porcentagem de conformidade, levou-se em consideração o número de critérios de aceitação. A quantidade de histórias de usuário não foi considerada como referência, pois algumas estão parcialmente implementadas, outras completas e algumas nem sequer foram iniciadas. Por essa razão, a análise com critérios de aceitação é feita de maneira mais minuciosa, detalhada e precisa.
+
+Dentre os 36 critérios de aceitação estabelecidos na documentação de requisitos, foi constatado que apenas 14 estão de fato implementados no código-fonte da aplicação. Portanto, o percentual de requisitos em conformidade com o sistema em funcionamento é de 39%.
+
+
 ![](http://imgur.com/K6NJk3G.jpg)
 
 ![](http://imgur.com/zxM5SRj.jpg)
