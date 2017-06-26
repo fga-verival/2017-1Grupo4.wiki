@@ -3,10 +3,9 @@
 2. <a href="#ICS">ICS</a>
 3. <a href="#Checklist">Checklist</a>
 4. <a href="#Conformidade dos artefatos">Conformidade dos artefatos</a>
-5. <a href="#Revisões de código em pares">Revisões de código em pares</a>
-6. <a href="#GQM">GQM</a>
+5. <a href="#GQM">GQM</a>
 
-
+<a name="Introdução"></a>
 # 1. Introdução
 
 Este relatório tem como objetivo apresentar o projeto para a realização de revisões estáticas na perspectiva da disciplina de Verificação e Validação de Software. Para isso, serão apresentados as considerações iniciais acerca do contexto geral do problema e o que a equipe planeja executar para a resolução do mesmo. Todo o processo de planejamento e elaboração será apresentado neste documento.
@@ -21,6 +20,7 @@ Na disciplina de Desenho de Software o principal objetivo é aplicar os padrões
 
 E, para que os padrões de software sejam integralmente aplicadas é necessária bastante organização, pois deve ser pensado uma maneira razoável para encaixar um padrão ao contexto em que está sendo utilizado no software. Sendo assim, aplicar os padrões de software acaba ficando um pouco mais complicado, exigindo uma melhor sistematização.
 
+<a name="ICS"></a>
 # 2. ICS - Inspeção Colaborativa de Software
 
 A ferramenta ICS, conforme definido no T1, foi utilizada como uma metodologia a se seguir no que diz respeito à revisão técnica, devido ao fato de se tratar de uma ferramenta dos anos 90’ e não possuir uma implementação atual. As revisões possuem dois revisores designados e um responsável pela revisão, está, sendo feita no Github em forma de Pull Request.
@@ -29,8 +29,10 @@ A ferramenta ICS, conforme definido no T1, foi utilizada como uma metodologia a 
 
 ![](http://imgur.com/ZEGvxMf.jpg)
 
+<a name="Checklist"></a>
 # 3. Checklist
 
+<a name="Conformidade dos artefatos "></a>
 # 4. Conformidade dos artefatos
 
 Segundo Pressman, a qualidade de software é definida como “conformidade com requisitos funcionais e de desempenho explicitamente declarados, normas de desenvolvimento explicitamente documentadas e características implícitas, que são esperadas em todo software desenvolvido profissionalmente”. Dessa forma, tendo como referência o backlog de histórias de usuário e o sistema em funcionamento, realizou-se uma análise de conformidade entre as duas partes supracitadas. 
@@ -45,9 +47,8 @@ Abaixo consta uma tabela com as histórias de usuário, suas respectivas descri�
 
 ![](http://imgur.com/oJFeNH4.jpg)
 
-# 5. Revisões de código em pares
-
-# 6. GQM
+<a name="GQM"></a>
+# 5. GQM
 
 Conforme descrito no T1, feito anteriormente, foi utilizado a abordagem Goal-Question-Metric (GQM) para verificar alguns aspectos do projeto que está sendo analisado. Abaixo, estão descritos os itens da abordagem GQM, de forma simplificada, que foram utilizados na avaliação.
 
