@@ -4,7 +4,7 @@
 3. <a href="#Checklist">Checklist</a>
 4. <a href="#Conformidade dos artefatos">Conformidade dos artefatos</a>
 5. <a href="#Revisões de código em pares">Revisões de código em pares</a>
-6. <a href="#Resultados do GQM">Resultados do GQM</a>
+6. <a href="#GQM">GQM</a>
 
 
 # 1. Introdução
@@ -47,11 +47,11 @@ Abaixo consta uma tabela com as histórias de usuário, suas respectivas descri�
 
 # 5. Revisões de código em pares
 
-# 6. Resultado do GQM
+# 6. GQM
 
 Conforme descrito no T1, feito anteriormente, foi utilizado a abordagem Goal-Question-Metric (GQM) para verificar alguns aspectos do projeto que está sendo analisado. Abaixo, estão descritos os itens da abordagem GQM, de forma simplificada, que foram utilizados na avaliação.
 
-#### Objetivos de Produto
+#### 6.1 Objetivos de Produto
 O1: Acompanhar a aplicação dos padrões de desenho de software no produto desenvolvido pela equipe da disciplina de Desenho de Software.
 O2: Verificar a documentação desenvolvida pela equipe da disciplina de Desenho de Software.
  
@@ -90,7 +90,7 @@ DC = Número de documentos esperados não desenvolvidos. Onde DC é um número i
 Resultado - Medição 1:
  
  
-M03 - 
+* M03 - 
 Questões respondidas:
 O2Q02
 Objetivo:
@@ -98,3 +98,154 @@ Verificar se os documentos desenvolvidos estão de acordo com o código que est�
 Indicador:
 DC = Número de documentos desatualizados. Onde DC é um número inteiro.
 Resultado - Medição 1:
+
+#### 6.2 Resultados do GQM
+
+* Objetivo 1
+
+Percebe-se que alguns dos padrões que foram apresentados em aulas da disciplina de Desenho de Software foram aplicados no projeto. Porém, nem todos esses padrões apresentados foram necessários para resolver a problemática do projeto, e a implementação destes acabaram sendo descartadas.
+
+As medições foram feitas de forma manual, observando o código disponível na plataforma GitHub e buscando por padrões que se encaixem com os apresentados em aula.
+	No tocante ao assunto, a maior parte dos padrões evidenciados para a solução do problema foram aplicados de maneira correta, exceto um. Logo abaixo irá ser detalhado os padrões utilizados, o que eles solucionaram.
+ 
+1. Singleton - Este padrão foi utilizado para resolver a problemática de instanciação do usuário no sistema, já que este permitia apenas um usuário local e não necessitava da funcionalidade de login para executar suas principais funcionalidades.
+
+```java
+/* This method can be used to get an instance of a user from the database. It also validates
+     *  if the student can be found in a DAO.
+     *
+     * @return Student object found
+     */
+    public Student getUserInstance(){
+        Student foundStudent = null;
+        final StudentDAO studentDAO= this.getUserDB();
+
+        final Boolean isStudentDAOAvailable = studentDAO != null;
+
+        // If the DAO is ready, the condition will try to get the student available in the DB.
+        if(isStudentDAOAvailable){
+            foundStudent = this.getUserDB().getDefaultStudent();
+        } else
+        {
+            Log.e("UserData: ", "NULLPOINTER found! Could not access StudentDAO in getUserInstance.");
+        }
+
+        return foundStudent;
+    } 
+```
+
+Ainda cabem melhorias na utilização do padrão, como deixar o método “privado” e a utilização de métodos e variáveis static.
+
+O padrão foi utilizado implicitamente pelo framework utilizado para gerenciar o banco de dados.
+
+
+2. Facade - Como a manipulação dos dados no banco de dados ficou um pouco complexa, mesmo ao utilizar os padrões DAO, foi criado um padrão Facade para simplificar algumas funcionalidades que se relacionam com o banco de dados.
+
+```java public class UserDataHelper {
+
+    public ArrayList<StudentPresence> getPresenceList(){
+        final Student user = this.getUserInstance();
+        final ArrayList<ArrayList<SchoolClass>> studentClasses = user.getStudentSchoolClasses();
+        ArrayList<StudentPresence> presenceList = new ArrayList<>();
+
+        // Get array sizes
+        final int classesSize = studentClasses.size();
+
+        // Interate over all student classes
+        for(int counter = 0; counter < classesSize; counter++){
+            final ArrayList<SchoolClass> classEventsList = studentClasses.get(counter);
+            String disciplineName = "";
+            Integer missedClassesCount = 0;
+
+            // Get list size and interate over each event of classes
+            final int eventsSize = classEventsList.size();
+```
+
+3. Adapter - O padrão Adapter foi utilizado para resolver a problemática de criação de listas com o conteúdo personalizado. De forma mais específica, era necessário um adaptador para traduzir os dados retirados do banco de dados em um item apresentável na lista.
+
+```java public class TaskListAdapter extends ArrayAdapter<Task> {
+
+    private ArrayList<Task> tasks;
+
+    public TaskListAdapter(Context context, ArrayList<Task> tasks) {
+        super(context, 0, tasks);
+        this.tasks = tasks;
+    }
+
+    @Override
+    public View getView(int position, View convertView, ViewGroup parent) {
+
+        // Check if an existing view is being reused, otherwise inflate the view
+        if (convertView == null) {
+            convertView = LayoutInflater.from(getContext()).inflate(R.layout.task_list, parent, false);
+        }
+
+        TextView tvTask = (TextView) convertView.findViewById(R.id.tl_task_name);
+        TextView tvDate = (TextView) convertView.findViewById(R.id.tl_task_date);
+
+        tvTask.setText(tasks.get(position).getTaskDescription());
+        tvDate.setText(tasks.get(position).getDateEvent().toString());
+
+        return convertView;
+    }
+}
+```
+
+4. Template Method - Este padrão não foi uma boa escolha por que ele não atendia de forma correta a problemática, a melhor escolha seria o Strategy. O usuário poderia escolher se a forma que ele escolheria ver as datas das provas por matéria, ou por proximidade. O Template method não permite isso, por ele tem uma sequência pré definida que deve ser seguida, logo o Strategy melhor se encaixa pois seria uma mudança de estratégia de se ver os dados.
+
+``` java
+ return allExams;
+}
+
+  abstract List <Exams> filterExams (List<Exam> allExams, String param, Context context);
+```
+
+5. Builder - O padrão builder foi utilizado para padronizar a criação de objetos complexos dentro do sistema, como por exemplo receber os dados do banco e montar uma “prova”. Nesse caso, a prova deveria ser montada em um passo-a-passo e então entregue a outra parte do sistema.
+
+```java
+
+        while(cursor.moveToNext()){
+            Exam.Builder builder = new Exam.Builder();
+            Exam exam = builder.setEventId(cursor.getInt(0))
+                    .setDateEvent(new Date(cursor.getLong(2)))
+                    .setStartTime(new Date(cursor.getLong(3)))
+                    .setEndTime(new Date(cursor.getLong(4)))
+                    .setLocalEvent(cursor.getString(5))
+                    .setDisciplineClassId(cursor.getInt(1))
+                    .setGrade(cursor.getFloat(6))
+                    .setContentExam(cursor.getString(7))
+                    .createExam();
+            exams.add(exam);
+        }
+
+        cursor.close();
+        return exams;
+    }
+
+```
+
+### Análise dos resultados
+
+Logo, é possível perceber que foram aplicados cinco padrões, mas apenas quatro foram aplicados com sucesso, corretamente. A proporção calculada então é de 80%, assim, um valor preocupante, como de acordo com a descrição da métrica presente no T1.
+
+A solução imediata a ser feita é revisar os padrões aplicados e corrigir o padrão Template Method para o padrão Strategy.
+
+* Objetivo 2
+
+A documentação do projeto em questão foi disponibilizado publicamente através da wiki do repositório do GitHub da equipe. Os documentos gerados estão divididos em cinco categorias: Processo, Requisitos, Análise e Design, Padrão de Projeto e Gerenciamento do Projeto.
+
+1. Processo
+
+A parte do Processo é encontrado a Modelagem do Processo de Desenvolvimento de Software. A equipe modelou o processo que seria seguido para a disciplina de Desenho de Software, dividida em duas principais níveis: de desenvolvimento e de gerência.
+
+Foi acompanhado o processo durante duas sprints e, no que foi possível averiguar, os eventos eram seguidos a rigor, sem nenhuma discordância com a modelagem.
+
+2. Requisitos
+
+Para a documentação relacionada a parte de Requisitos de Software foram desenvolvidos seis documentos para que fossem atendidos todos os pontos de requisitos: dos funcionais aos não funcionais. São eles: Glossário, Elicitação de Requisitos, Documento de Visão, Documento de Casos de Uso, Users Stories e Requisitos Não Funcionais (NFR).
+
+- Glossário: documento com a finalidade de apresentar aos interessados os principais termos provavelmente desconhecidos por eles. O glossário está apresentando os termos essenciais ao programa e que possam gerar dúvidas ao público alvo do documento, porém existem 6 termos que seria de bastante valia que fossem incluídos no glossário.
+
+- Elicitação de Requisitos: é apresentado uma pequena introdução do que é a elicitação de requisitos. Em seguida, mostrado que foram utilizadas três técnicas para a elicitação dos requisitos do projeto, onde todos foram especificados no documento, sendo mostrado o objetivo de cada um e o resultado obtido através desta técnica. Todo o documento segue de acordo com o que foi realizado pelo grupo.
+
+- Documento de visão: é nele que são explicados os problemas e soluções do software que será desenvolvido, dando um overview do produto, envolvidos e funcionalidades.
