@@ -32,6 +32,26 @@ A ferramenta ICS, conforme definido no T1, foi utilizada como uma metodologia a 
 <a name="Checklist"></a>
 # 3. Checklist
 
+Foi escolhido o modelo proposto por Cherchak (1996) que envolve uma abordagem estatística em relação aos itens de inspeção. O modelo divide os itens de inspeção em dois categorias: “Aonde olhar?” que representa uma funcionalidade particular de um projeto e a segunda categoria é: “Como detectar?” serve como uma questão que deve ajudar o inspetor a encontrar o defeito, de acordo com o proposto foi inspecionado alguns artefatos como o diagrama de sequência e o documento de arquitetura.
+
+Seguindo o modelo proposto e preocupado com os objetivos de cada artefato que foi inspecionado, o checklist proposto para o diagrama de sequência envolveu os as atividades e sua conformidade com todos os módulos do sistema, atores, entradas e saídas e entidades envolvidas. De acordo com todas as atividades do diagrama, o checklist a seguir segue o modelo proposto levando em conta qualquer atividade do diagrama.
+
+Item|Aonde olhar|Como detectar|
+-----|-----|---------
+1|x|É representado de acordo com as entradas da entrada no sistema neste estágio?|
+2|x|É representado de acordo com as saídas do sistema neste estágio?|
+3|x|É representado o ator correto nesta atividade?|
+4|x|Existiu alguma atividade que foi despercebida?|
+
+O outro artefato escolhido para inspeção é o documento de arquitetura, este artefato por ser mais completo e abrangente cada categoria pertencente ao “Aonde olhar?” vai envolver itens diferente na categoria “Como detectar”, os checklists a seguir foram propostos para inspecionar o documento de arquitetura.
+
+Item|Aonde olhar|Como detectar|
+-----|-----|---------
+1|x|A finalidade está de acordo com os requisitos do cliente?|
+2|x|A finalidade está de acordo com a noção geral dos stakeholders do projeto?|
+3|x|A finalidade está clara para a compreensão de um possível novo integrante da equipe?|
+4|x|x|
+
 <a name="Conformidade dos artefatos "></a>
 # 4. Conformidade dos artefatos
 
