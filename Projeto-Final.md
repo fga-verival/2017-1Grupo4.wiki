@@ -277,6 +277,7 @@ Para a documentação relacionada a parte de Requisitos de Software foram desenv
 
 - Documento de visão: é nele que são explicados os problemas e soluções do software que será desenvolvido, dando um overview do produto, envolvidos e funcionalidades.
 
+<a name="Conclusão"></a>
 # 7. Conclusão
 
 O trabalho desenvolvido teve um impacto importante no desenvolvimento do trabalho relacionado a disciplina de Desenho de Software, principalmente de verificar se os documentos inspecionados estão de acordo com o exigido pela disciplina referente ao projeto e validar se os documentos estão atendendo o propósito para que foram destinados, assim como verificar se o que foi implementado está de acordo com o que foi proposto através das histórias de usuários e validado se está funcionando corretamente de acordo com os critérios de aceitação.
