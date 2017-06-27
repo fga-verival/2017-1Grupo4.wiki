@@ -4,7 +4,7 @@
 3. <a href="#Checklist">Checklist</a>
 4. <a href="#Conformidade dos artefatos">Conformidade dos artefatos</a>
 5. <a href="#GQM">GQM</a>
-6. <a href="Conclusão">Conclusão</a>
+6. <a href="#Conclusão">Conclusão</a>
 
 <a name="Introdução"></a>
 # 1. Introdução
